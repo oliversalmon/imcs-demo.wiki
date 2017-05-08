@@ -15,7 +15,7 @@
 ![domain package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-domain.png)
 
 ### database Package Diagram
-[database package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-database.png)
+![database package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-database.png)
 
 ### cachemapstore Package Diagram
 ![cachemapstore package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-cachemapstore.png)
