@@ -22,3 +22,5 @@
 
 ### cachefactory Package Diagram
 ![cachefactory package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-cachefactory.png)
+
+### Sequence Diagram for Trade Streamer
