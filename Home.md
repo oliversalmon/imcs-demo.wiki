@@ -24,4 +24,6 @@
 ![cachefactory package](https://github.com/oliversalmon/imcc-demo/blob/master/wiki-images/imcc-cachefactory.png)
 
 ### Sequence Diagram for Trade Streamer
+![Trade Streamer](https://github.com/oliversalmon/imcs-demo/blob/master/wiki-images/Trade%20Streamer.png)
+
 ![Position Aggregation Sequence](https://github.com/oliversalmon/imcs-demo/blob/master/wiki-images/Position%20Aggregator.png)
